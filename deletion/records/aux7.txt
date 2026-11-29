@@ -1,0 +1,7 @@
+A.R.D. / AUX7 / 1998-11-17
+DEVICE STATUS: ACTIVE
+TIME: 06:40
+CENTRAL ACK: LOST
+EXTENSION DIRECTORY: aux7
+EXTENSION INDEX: monitor.html
+The extension is relative to this file. Original control word survives only in the frequency register.
