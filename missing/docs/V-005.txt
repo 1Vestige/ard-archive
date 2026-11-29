@@ -1,0 +1,9 @@
+V-005 | 1962-11-16
+Указатель адресов
+
+Адресный регистр, редакция 16.11
+01 — SCHOOL / LIPA
+02 — HOSPITAL / LIPA
+03 — FACTORY / RUDNA
+05 — PRISON / RUDNA
+Дополнение: C2 — SEVER; A1 — LIPA; B3 — RUDNA.
