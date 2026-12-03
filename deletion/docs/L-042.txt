@@ -1,0 +1,6 @@
+L-042 / 1998-11-17
+Статус исполнения / Execution status
+
+Распоряжение DEL-12 отозвано (O-013); факт исполнения после отзыва не установлен. Центральный каталог не возвращает B по обычному поиску; это не доказывает физического удаления B. Z-003: центральный узел отключён, автономный активен; обе отметки 06:40. Сохранить исходные журналы, а не восстанавливать отсутствующую подпись.
+
+EN / DEL-12 revoked (O-013); execution after revocation not established. Ordinary central lookup no longer returns B; this does not prove physical deletion of B. Z-003: central offline, autonomous active; both marked 06:40. Preserve original logs, do not reconstruct missing signature.

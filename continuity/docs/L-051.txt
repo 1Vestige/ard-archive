@@ -1,0 +1,6 @@
+L-051 / 1998-11-18
+Повторная сверка / Repeat audit
+
+TX-05: после отключения центра автономный тракт позволяет отдельно прочитать L-031 и L-032. Оба свидетельства сохранились; живое присутствие обеих женщин в 1998 году не проверено. Погодные пробы в текущем мире проверяют устойчивость регистрации, а не личность пациентки. Совпадение отметок 06:40 не синхронизирует разные годы.
+
+EN / TX-05: after central shutdown the autonomous channel allows L-031 and L-032 to be read separately. Both testimonies persist; physical presence of both women in 1998 is unverified. Weather samples in the present world test record continuity, not patient identity. Matching 06:40 labels do not synchronize different years.

@@ -1,0 +1,6 @@
+L-021 / 1962-11-18
+Разрыв линии L-04 / Line break
+
+До изменения: корпус №4, C2 → больница №02, Липа. После: корпус отсутствует в адресном регистре, линия удалена с плана, больница остаётся. Ведомость отключения не устанавливает причину исчезновения. Сохранилась отдельная контрольная копия схемы.
+
+EN / Before: building 4, C2 → hospital 02, Lipa. After: building absent from the address registry, line removed from plan, hospital remains. The disconnect log does not establish the cause of the disappearance. An independent schematic survives.

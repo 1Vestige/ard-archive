@@ -1,0 +1,6 @@
+L-015 / 2004-12-04
+Журнал редакции / Revision log
+
+Оператор зеркала 04 И. Левина: в публичной выписке ARD-83-014 нормализовала год бланка к году экспедиции (1983). Основание: автоматическая проверка дат, не осмотр оригинала. Бумажная копия и ARD-98-004 сохраняют 17.11.1998. Исправление касается каталога, не физического события. Пометка «по оригиналу» ошибочна; исходная редакция оставлена для аудита.
+
+EN / Mirror 04 operator I. Levina normalized the form year to the expedition year (1983) in public abstract ARD-83-014. Basis: automatic date validation, not inspection of the original. Paper copy and ARD-98-004 retain 17 Nov 1998. This is a catalog change, not a physical event. The “from original” label is erroneous; the earlier version is retained for audit.
